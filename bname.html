@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browser Detection</title>
+</head>
+<body>
+    <h1 id="browserMessage"></h1>
+
+    <script>
+        const browserMessage = document.getElementById('browserMessage');
+
+const userAgent = navigator.userAgent;
+const browserName = /Chrome|Firefox|MSIE|Edge|Safari|Opera/.exec(userAgent)[0];
+
+let message = `You are using ${browserName}.`;
+
+
+
+browserMessage.textContent = message;
+    </script>
+</body>
+</html>

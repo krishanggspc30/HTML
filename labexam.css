@@ -1,0 +1,44 @@
+body{
+    
+    background-image: url('server3.jpeg');
+
+}
+keyframes 0%{
+
+}
+h1 {
+    font-family: joker;
+    font-size: 50px;
+    color: aquamarine;
+    text-align:center;
+
+}
+.form{
+    background-color: black;
+    width: 500px;
+    height: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+    padding-left: 150px;
+    font-size: 20px;
+    color:white;
+    
+}
+.highlight{
+    background-color: aliceblue;
+    
+}
+.submit{
+    border-radius: 5px;
+    background-color:blue;
+    color: white;
+}
+
+.form input[type="text"],
+.form input[type="email"],
+.form input[type="password"],
+.form input[type="tel"] {
+    width: 300px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<style>
+    #ex{
+        height:200px;
+        width: 200px;
+        color:aliceblue;
+        padding: 10px;
+        box-sizing: border-box;
+        background-color: blueviolet;
+        margin-bottom: 5px;
+    }
+
+</style>
+<body>
+
+<p id="p1"></p>
+<div id="ex"></div>
+<button onclick="fn()">Click!</button>
+<script>
+const v = document.getElementById("p1").onkeydown = function
+myFunction(e){
+    var KeyPressed=e.keyCode;
+    var character=String.fromCharCode(KeyPressed);
+    alert("Key"+character+"was pressed");
+}
+var a = document.doctype.name;
+var div_v = document.getElementById("ex");
+div_v.innerHTML = "Hello";
+//console.log("V: ", v,"A: ",a);
+var bool = false;
+function fn(){
+    if(!bool)
+        div_v.style = "background-color:red";
+    else
+        div_v.style = "background-color:blueviolet";
+    bool = !bool;
+}
+</script>
+
+</body>
+</html>

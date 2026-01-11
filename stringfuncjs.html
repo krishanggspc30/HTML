@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    
+    <input type="text" id="str1">
+    <input type="text" id="str2">
+    <button onclick="concatStrings()">Concatenate Strings</button><p id="demo"></p><br>
+    <input type="text" id="str3" >
+    <button onclick="convertToLowerCase()">LowerCase</button><p id="demo2"></p><br>
+    <input type="text" id="str4">
+    <button onclick="convertToUpperCase()">UpperCase</button><p id="demo3"></p><br>
+    <input type="text" id="str5">
+    <button onclick="getLength()">Get Length</button><p id="demo4"></p>
+    <button type="reset">reset</button>
+
+
+    <script>
+      function concatStrings() {
+  var str1 = document.getElementById("str1").value;
+  var str2 = document.getElementById("str2").value;
+  var result = str1.concat(" ", str2);
+  document.getElementById("demo").innerHTML = result;
+}
+function convertToLowerCase() {
+  var str3 = document.getElementById("str3").value;
+  var result = str3.toLowerCase();
+  document.getElementById("demo2").innerHTML = result;
+}
+function convertToUpperCase() {
+  var str4 = document.getElementById("str4").value;
+  var result = str4.toUpperCase();
+  document.getElementById("demo3").innerHTML = result;
+}
+function getLength() {
+  var str5 = document.getElementById("str5").value;
+  var length = str5.length;
+  document.getElementById("demo4").innerHTML = "The length of the string is: " + length;
+}
+
+    </script>
+  </body>
+</html>

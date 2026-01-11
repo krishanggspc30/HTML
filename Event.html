@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <input type="text" onkeydown="myFunction()">
+        <script>
+        document.getElementById("keyExample").onkeydown = function
+        myFunction(e){
+        var KeyPressed=e.keyCode;
+        var character=String.fromCharCode(KeyPressed);
+        alert("Key" + character + "was pressed");
+        }
+        </script>
+    </body>
+</html>

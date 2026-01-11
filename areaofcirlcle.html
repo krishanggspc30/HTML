@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draw Circle</title>
+    <style>
+        #canvas {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <h2>Draw Circle</h2>
+    <label for="radius">Enter the radius of the circle:</label>
+    <input type="number" id="radius" name="radius">
+    <button onclick="drawCircle()">Draw Circle</button>
+    <br><br>
+    <canvas id="canvas" width="400" height="400"></canvas>
+
+    
+
+        <script>
+            function drawCircle() {
+    
+    var radius = document.getElementById('radius').value;
+
+    
+    if (radius === '' || isNaN(radius)) {
+        alert('Please enter a valid number for the radius.');
+        return;
+    }
+
+    
+    var canvas = document.getElementById('canvas');
+    var ctx = canvas.getContext('2d');
+
+   
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    
+    var centerX = canvas.width / 2;
+    var centerY = canvas.height / 2;
+
+    
+    ctx.beginPath();
+    ctx.arc(centerX, centerY, radius, 0, 2 * Math.PI);
+    ctx.stroke();
+}
+
+
+        </script>
+        
+    </body>
+</html>

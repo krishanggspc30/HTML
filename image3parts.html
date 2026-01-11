@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            .image-split {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.image-split img {
+  width: 100%;
+  height: auto;
+  transform: skewY(-10deg);
+}
+
+.image-split:before {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 100%;
+  background: #fff;
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: skewY(10deg);
+}
+
+.image-split:after {
+  content: "";
+  display: block;
+  width: 50%;
+  height: 100%;
+  background: #fff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  opacity: 0.5;
+  transform: skewY(10deg) translateY(100%);
+}
+        </style>
+    </head>
+    <body>
+        <div class="image3part">
+            <img src="batvssup.jpeg" alt="Three-part image">
+          </div>
+    </body>
+</html>

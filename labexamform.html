@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Student Registration Form</title>
+	<link rel="stylesheet" href="labexam.css">
+</head>
+<body>
+    <div><h1>Lab Exam Form</h1></div>
+    <div class="form">
+	<form id="registrationForm">
+        <label for="Name">Name:</label><br>
+        <input type="text" id="Name" name="Name" required>
+        <br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required>
+        <br><br>
+        <label for="confirmPassword">Confirm Password:</label><br>
+        <input type="password" id="confirmPassword" name="confirmPassword" required>
+        <br><br>
+        <label for="mobileNumber">Mobile Number:</label><br>
+        <input type="tel" id="mobileNumber" name="mobileNumber" required>
+        <br><br>
+        <label for="address">Address:</label><br>
+        <input type="text" id="address" name="address" required>
+        <br><br><br>
+        <button type="submit" class="submit">Submit</button>
+        <button type="reset" class="submit">Reset</button>
+    </form></div>
+    <script>
+        const form = document.getElementById('registrationForm');
+const firstName = document.getElementById('firstName');
+const lastName = document.getElementById('lastName');
+const email = document.getElementById('email');
+const password = document.getElementById('password');
+const confirmPassword = document.getElementById('confirmPassword');
+const mobileNumber = document.getElementById('mobileNumber');
+const address = document.getElementById('address');
+const submit = document.getElementById('submit');
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    if (Name.value.length < 2 ||!/^[a-zA-Z]+$/.test(Name.value)) {
+        alert('First name should only contain alphabets and the length should not be less than 6 characters.');
+        return;
+    }
+
+    
+
+    if (email.value === '' ||!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email.value)) {
+        alert('Please enter a valid email address.');
+        return;
+    }
+
+    if (password.value.length < 8 ||!/[A-Z]/.test(password.value) ||!/[!@#$%^&*(),.?":{}|<>]/.test(password.value) ||!/[0-9]/.test(password.value)) {
+        alert('Password should not be less than 8 characters length and contains at-least one uppercase, special symbol, and digit.');
+        return;
+    }
+
+    if (confirmPassword.value!== password.value) {
+        alert('Passwords do not match.');
+        return;
+    }
+
+    if (mobileNumber.value.length!== 10 ||!/^[0-9]+$/.test(mobileNumber.value)) {
+        alert('Phone number should contain 10 digits only.');
+        return;
+    }
+
+    if (address.value === '') {
+        alert('Address should not be an empty field.');
+        return;
+    }
+    const result = confirm("Are you sure you want to submit the form");
+    // Submit form if all fields are valid
+    if(result){
+    form.submit();
+    }
+});
+    </script>
+</body>
+</html>
+
+		

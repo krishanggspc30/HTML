@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Registration Form</title>
+        <style>
+            table{
+                padding: 5px;
+                border: 5px solid whitesmoke;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 150px;
+                width: 30%;
+                text-decoration-color: whitesmoke;
+            }
+            body {
+            align-items: center;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            height: 100vh;                                                                   
+            color: aliceblue;
+            }
+
+            .form {
+                background-color: #15172b;
+                border-radius: 20px;
+                box-sizing: border-box;
+                height: 500px;
+                padding: 20px;
+                width: 320px;
+                color:#08d
+            }
+            input, select, textarea {
+color: lightblue;
+}
+
+
+
+            .submit {
+                background-color: red;
+                border-radius: 15px;
+                border: 0;
+                box-sizing: border-box;
+                color: #eee;
+                cursor: pointer;
+                font-size: 18px;
+                height: 50px;
+                margin-top: 38px;
+  
+            text-align: center;
+            width: 100%;
+                }
+
+            .submit:active {
+                background-color: #06b;
+                }
+                .input {
+                background-color: #303245;
+                border-radius: 12px;
+                border: 0;
+                box-sizing: border-box;
+                color: #eee;
+                font-size: 18px;
+                height: 100%;
+                outline: 0;
+                padding: 4px 20px 0;
+                width: 100%;
+                }
+    .backy{
+        background-color: #000;
+        padding: 10px;
+        width: 250px;
+    }
+        </style>
+    </head>
+    <body>
+        <form action="">
+            <font color="#06b">
+            <table border="5">
+                <tr>
+                    <th><label for="Name">Name:</label></th>
+                    <td><input type="text" placeholder="Enter Your Name" class="backy"></td>
+                </tr>
+                <tr>
+                    <th><label for="pwd">Password:</label></th>
+                    <td><input type="password" id="pwd" name="pwd" placeholder="Enter a Strong Password" class="backy"></td>
+                </tr>
+                <tr>
+                    <th><label for="email">E-Mail:</label></th>
+                    <td><input type="text" name="email" placeholder="Enter Your Email" class="backy"></td>
+                </tr>
+                <tr>
+                    <th><label for="phone">Mobile:</label></th>
+                    <td><input type="tel" name="phone" pattern="" placeholder="+911234567890" class="backy"></td>
+                </tr>
+                <tr>
+                    <th><label for="sex">Sex:</label></th>
+                    <td><input type="radio" name="sex" id="male">Male
+                    <input type="radio" name="sex" id="female">Female
+                    <input type="radio" name="sex" id="other">Other</td>
+                </tr>
+                <tr>
+                    <th><label for="dob">D.O.B.:</label></th>
+                    <td><input type="date" name="dob" id="dob"></td>
+                </tr>
+                <tr>
+                    <th><label for="languages">Languages Known:</label></th>
+                    <td><input type="checkbox" name="Hindi">Hindi
+                    <input type="checkbox" name="English" id="">English
+                    <input type="checkbox" name="Sanskrit" id="">Sanskrit</td>
+                </tr>
+                <tr>
+                    <th><label for="address">Address:</label></th>
+                    <td><textarea name="address" id="" cols="30" rows="5" placeholder="Enter Residential Address" overflow="scrollable" class="backy"></textarea></td>
+                </tr>
+                <tr><th><input type="Submit" name="Submit" id="Submit" value="Submit" class="submit"></th></tr>
+            </table></font>
+        </form>
+    </body>
+</html>
